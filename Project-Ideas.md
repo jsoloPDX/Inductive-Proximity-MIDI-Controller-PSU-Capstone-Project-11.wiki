@@ -14,4 +14,4 @@ This device would use MIDI data to control mechanized drum sticks in order to pl
 
 This would take a sound input (live or pre-recorded) and use the FFT to get the frequency spectrum. The processor would then control actuators in order to display the frequency spectrum. One idea would be to control a basic musical instrument (string and hammer per frequency bin), which could end up like a crude musical harmony device. If the base design were completed in a timely manner, an interesting application of the device would be to have the output actuate a couple of octaves on a piano in order to provide an algorithmic real-time musical accompaniment to a live or pre-recorded piece of music.
 
-![](http://imgur.com/a/wjH7o)
+![](http://i.imgur.com/FEFmixm.png)
