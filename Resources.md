@@ -5,3 +5,7 @@
 
 # Eagle CAD
 * [Website](https://cadsoft.io/)
+
+# MIDI
+* [Specifications](https://www.midi.org/specifications)
+* [5-Pin DIN Schematic](https://www.midi.org/specifications/item/midi-din-electrical-specification)
