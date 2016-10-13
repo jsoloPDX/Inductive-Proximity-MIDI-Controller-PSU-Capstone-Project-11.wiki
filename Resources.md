@@ -3,6 +3,7 @@
 * [IDE Software](https://www.arduino.cc/en/Main/Software)
 * [AVR Studio](http://www.atmel.com/tools/atmelstudio.aspx)
 * [Arduino MIDI tutorial](https://www.arduino.cc/en/Tutorial/Midi)
+* [Arduino MIDI library](https://github.com/FortySevenEffects/arduino_midi_library/)
 
 # Eagle CAD
 * [Website](https://cadsoft.io/)
