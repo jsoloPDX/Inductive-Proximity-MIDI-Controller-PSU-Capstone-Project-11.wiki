@@ -1,0 +1,7 @@
+# Arduino
+* [ATMEGA328 Datasheet ](http://www.atmel.com/Images/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_datasheet.pdf)
+* [IDE Software](https://www.arduino.cc/en/Main/Software)
+* [Arduino MIDI tutorial](https://www.arduino.cc/en/Tutorial/Midi)
+
+# Eagle CAD
+* [Website](https://cadsoft.io/)
