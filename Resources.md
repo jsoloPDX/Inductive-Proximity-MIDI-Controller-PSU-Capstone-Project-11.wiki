@@ -1,7 +1,10 @@
 # Arduino
 * [ATMEGA328 Datasheet ](http://www.atmel.com/Images/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_datasheet.pdf)
+* [Uno Pinout](https://drive.google.com/a/pdx.edu/file/d/0Bw6o2vSkoNfOaTAydHNPWDQzRzg/view?usp=sharing)
 * [IDE Software](https://www.arduino.cc/en/Main/Software)
 * [AVR Studio](http://www.atmel.com/tools/atmelstudio.aspx)
+
+* [Run Arduino Without Board](https://www.arduino.cc/en/Tutorial/ArduinoToBreadboard)
 * [Arduino MIDI tutorial](https://www.arduino.cc/en/Tutorial/Midi)
 * [Arduino MIDI library](https://github.com/FortySevenEffects/arduino_midi_library/)
 
