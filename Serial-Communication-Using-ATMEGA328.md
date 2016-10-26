@@ -1,4 +1,5 @@
 # Serial Communication with ATMEGA328
+### Practicum Team 11 - Fall 2016 ###
 
 ## MIDI 1.0 Specifications
 From Wiki (https://en.wikipedia.org/wiki/MIDI_1.0): 
