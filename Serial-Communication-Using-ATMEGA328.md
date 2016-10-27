@@ -225,3 +225,68 @@ void USART_Transmit( unsigned char data )
 	UDR0 = data;
 }
 ```
+
+## Basic MIDI Example
+The MIDI Data format will be explained elsewhere, but the basic info is here:  https://www.midi.org/specifications/item/table-1-summary-of-midi-message
+  
+```c
+#define F_CPU 16000000UL 
+#define BAUD 31250
+#define MYUBRR F_CPU/16/BAUD-1
+
+#include <avr/io.h> 
+#include <util/delay.h>
+
+void USART_Init( unsigned int ubrr);
+void USART_Transmit( unsigned char data );
+
+void main( void )
+{
+	USART_Init(MYUBRR);
+	unsigned char NoteON = 0x90;
+	unsigned char DataNote = 0x30;
+	unsigned char DataVelocity = 0x7F; 
+	unsigned char NoteOFF = 0x80; 
+
+	while(1)
+	{
+		// Test MIDI TX with some Note On/Off commands
+		USART_Transmit(NoteON); 
+		USART_Transmit(DataNote);
+		USART_Transmit(DataVelocity);
+		_delay_ms(1000);
+		USART_Transmit(NoteOFF);
+		USART_Transmit(DataNote);
+		USART_Transmit(DataVelocity);
+		_delay_ms(1000);
+		
+	}
+
+}
+
+void USART_Init( unsigned int ubrr)
+{
+	/*Set baud rate */
+	/* UBRR0H contains the 4 most significant bits of the
+	baud rate. UBRR0L contains the 8 least significant
+	bits.*/  
+	UBRR0H = (unsigned char)(ubrr>>8);
+	UBRR0L = (unsigned char)ubrr;
+	
+
+	/*Enable transmitter */
+	UCSR0B = (1<<TXEN0);
+	
+	/* Set frame format: 8data */
+	UCSR0C = (1<<USBS0)|(3<<UCSZ00);
+}
+
+void USART_Transmit( unsigned char data )
+{
+	/* Wait for empty transmit buffer */
+	while ( !( UCSR0A & (1<<UDRE0)) );
+	
+	/* Put data into buffer, sends the data */
+	UDR0 = data;
+}
+```
