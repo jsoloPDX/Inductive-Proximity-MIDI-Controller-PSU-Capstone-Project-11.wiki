@@ -1,5 +1,5 @@
 # Arduino
-* [ATMEGA328 Datasheet ](http://www.atmel.com/Images/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_datasheet.pdf)
+* [ATMEGA328 Datasheet ](http://www.atmel.com/images/atmel-42397-8-bit-avr-microcontroller-atmega328pb_datasheet.pdf)
 * [Uno Pinout](https://drive.google.com/a/pdx.edu/file/d/0Bw6o2vSkoNfOaTAydHNPWDQzRzg/view?usp=sharing)
 * [IDE Software](https://www.arduino.cc/en/Main/Software)
 * [AVR Studio](http://www.atmel.com/tools/atmelstudio.aspx)
