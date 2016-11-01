@@ -11,6 +11,7 @@
 
 # Eagle CAD
 * [Website](https://cadsoft.io/)
+* [Adafruit Library (Includes MIDI jack)](https://github.com/adafruit/Adafruit-Eagle-Library)
 
 # MIDI
 * [Specifications](https://www.midi.org/specifications)
