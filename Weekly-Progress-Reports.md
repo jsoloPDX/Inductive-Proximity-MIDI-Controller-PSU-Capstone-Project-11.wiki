@@ -14,4 +14,8 @@
  Unable to get a license key for the FPGA tool set.  
  Need Lisa to call vendor.
 
-# Individual Reports
+# Individual Reports  
+[Casey](https://github.com/jsoloPDX/Inductive-Proximity-MIDI-Controller-PSU-Capstone-Project-11/wiki/Casey's-Weekly-Progress-Reports)  
+[Charles](https://github.com/jsoloPDX/Inductive-Proximity-MIDI-Controller-PSU-Capstone-Project-11/wiki/Charles'-Weekly-Progress-Reports)  
+[Eric](https://github.com/jsoloPDX/Inductive-Proximity-MIDI-Controller-PSU-Capstone-Project-11/wiki/Eric's-Weekly-Progress-Reports)  
+[James](https://github.com/jsoloPDX/Inductive-Proximity-MIDI-Controller-PSU-Capstone-Project-11/wiki/James'-Weekly-Progress-Reports)
