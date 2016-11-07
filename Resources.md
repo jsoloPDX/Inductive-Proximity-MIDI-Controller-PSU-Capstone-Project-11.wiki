@@ -8,6 +8,7 @@
 * [Run Arduino Without Board](https://www.arduino.cc/en/Tutorial/ArduinoToBreadboard)
 * [Arduino MIDI tutorial](https://www.arduino.cc/en/Tutorial/Midi)
 * [Arduino MIDI library](https://github.com/FortySevenEffects/arduino_midi_library/)
+* [Arduino over Serial](https://github.com/jsoloPDX/Inductive-Proximity-MIDI-Controller-PSU-Capstone-Project-11/wiki/Serial-Communication-Using-ATMEGA328)
 
 # Eagle CAD
 * [Website](https://cadsoft.io/)
