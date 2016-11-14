@@ -9,3 +9,14 @@ Test PWM to analog output filter. Decide on specific ICs and components for CPU 
 Problems:  
 None
 *************************************
+*************************************
+Date: 11/13/2017  
+Last Week:  
+Began CPU board. Assisted in experiments with both boards. Created CPU BOM. 
+
+Next Week:  
+Finalize final part IDs with group. Complete HW #5 (Due 11/17)
+
+Problems:  
+Need to replace inverter on board with sn7414. Eagle CAD will not allow the part to be replaced (error mapping VSS pin)
+*************************************
