@@ -20,3 +20,14 @@ Finalize final part IDs with group. Complete HW #5 (Due 11/17)
 Problems:  
 Need to replace inverter on board with sn7414. Eagle CAD will not allow the part to be replaced (error mapping VSS pin)
 *************************************
+*************************************
+Date: 11/20/2016
+Last Week:
+Completed homework 5, began homework 6. Generated BOM for sensor board.
+
+Next week:
+Assist in code writing, begin writing user documentation and presentation.
+
+Problems:
+Need some voltage and frequency information from Charles to complete homework 6.
+*************************************
