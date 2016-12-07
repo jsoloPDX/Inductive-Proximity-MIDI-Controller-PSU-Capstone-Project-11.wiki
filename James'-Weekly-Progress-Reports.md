@@ -31,3 +31,13 @@ Assist in code writing, begin writing user documentation and presentation.
 Problems:
 Need some voltage and frequency information from Charles to complete homework 6.
 *************************************
+*************************************
+Date: 12/6/2016
+Last Week:
+Worked on homework 7 and started presentation slides
+
+Next week:
+N/A
+
+Problems:
+Need to rehearse presentation
