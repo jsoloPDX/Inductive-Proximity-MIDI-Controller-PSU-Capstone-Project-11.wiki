@@ -1,8 +1,8 @@
 Welcome to the Inductive-Proximity-MIDI-Controller-PSU-Capstone-Project-11 wiki!
 
-* [Homework 6](https://github.com/jsoloPDX/Inductive-Proximity-MIDI-Controller-PSU-Capstone-Project-11/blob/master/Team11-Homework6.pdf)
+* [Homework 6](https://github.com/jsoloPDX/Inductive-Proximity-MIDI-Controller-PSU-Capstone-Project-11/blob/master/T11-Homework/Team11-Homework6.pdf)
 
-* [Homework 5](https://github.com/jsoloPDX/Inductive-Proximity-MIDI-Controller-PSU-Capstone-Project-11/blob/master/Team11-Homework5.pdf)
+* [Homework 5](https://github.com/jsoloPDX/Inductive-Proximity-MIDI-Controller-PSU-Capstone-Project-11/blob/master/T11-Homework/Team11-Homework5.pdf)
 
 Project Submission Pages:  
 * [Project Ideas](https://github.com/jsoloPDX/Inductive-Proximity-MIDI-Controller-PSU-Capstone-Project-11/wiki/Project-Ideas)  
